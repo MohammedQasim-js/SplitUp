@@ -1,0 +1,42 @@
+:root {
+  /* SplitUp core brand palette */
+  --color-background: #e4eeea;
+  --color-surface: #a9cdb8;
+  --color-primary: #3e8e7e;
+  --color-dark: #123b36;
+
+  /* Derived tints, inks, and hairlines */
+  --color-surface-elevated: rgba(255, 255, 255, 0.72);
+  --color-surface-solid: #f2f7f5;
+  --color-surface-muted: #d5e4de;
+  --color-surface-soft: #c4dacd;
+  --color-ink: #123b36;
+  --color-ink-secondary: #2c554f;
+  --color-ink-muted: #4b6e68;
+  --color-border: rgba(18, 59, 54, 0.12);
+  --color-border-strong: rgba(18, 59, 54, 0.22);
+  --color-accent-hover: #327668;
+  --color-accent-soft: rgba(62, 142, 126, 0.12);
+
+  /* Semantic educational feedback (always paired with text/icon) */
+  --color-positive: #1f6f5c;
+  --color-positive-bg: rgba(31, 111, 92, 0.11);
+  --color-caution: #8a5a14;
+  --color-caution-bg: rgba(138, 90, 20, 0.12);
+  --color-risk: #943430;
+  --color-risk-bg: rgba(148, 52, 48, 0.11);
+
+  /* Radii & restrained elevation */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --shadow-soft: 0 2px 10px -2px rgba(18, 59, 54, 0.06), 0 1px 2px rgba(18, 59, 54, 0.04);
+  --shadow-card: 0 10px 30px -14px rgba(18, 59, 54, 0.12), 0 1px 3px rgba(18, 59, 54, 0.05);
+  --shadow-neu: 6px 6px 14px rgba(18, 59, 54, 0.07), -6px -6px 14px rgba(255, 255, 255, 0.65);
+  --shadow-neu-inset: inset 2px 2px 5px rgba(18, 59, 54, 0.08), inset -2px -2px 5px rgba(255, 255, 255, 0.65);
+
+  /* Motion curve */
+  --ease-calm: cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SplitUp — Story-Based Money-Choice Simulator",
+  "description": "Break down money choices. Build better habits. An interactive, fictional financial-literacy simulator (FIN02) with transparent assumptions and zero real money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
